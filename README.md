@@ -1,5 +1,9 @@
 # context-xray
 
+> **Moved.** This is now `npx mcp-wtf cost`, in [mcp-wtf](https://github.com/Beeeeen/mcp-wtf). This repository is archived.
+>
+> **Security:** reports written with `--json` or `--save` contain the `env` and `headers` values from your MCP config. If you committed, cached or uploaded one, rotate those credentials.
+
 **See what your agent setup costs you — before you type a word.**
 
 [![CI](https://github.com/Beeeeen/context-xray/actions/workflows/ci.yml/badge.svg)](https://github.com/Beeeeen/context-xray/actions/workflows/ci.yml)
